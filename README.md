@@ -300,3 +300,8 @@ This scaffold is set up for local development. Before deploying:
 - [ ] Real `STORAGE_ACCESS_KEY` / `STORAGE_SECRET_KEY` instead of the dev defaults, and
       point `STORAGE_ENDPOINT_PUBLIC` at your MinIO host over HTTPS
 - [ ] Rate limiting on `/auth/login` and `/auth/register`
+
+## Contributors
+@mpapachrys
+@DimitrisPapachrysanthou
+@dimitrisgalanisun-art
