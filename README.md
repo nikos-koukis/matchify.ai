@@ -302,6 +302,6 @@ This scaffold is set up for local development. Before deploying:
 - [ ] Rate limiting on `/auth/login` and `/auth/register`
 
 ## Contributors
-@mpapachrys
+@[mpapachrys](https://discord.com/channels/@me/1529134160088797266/1532436026335695040)
 @DimitrisPapachrysanthou
 @dimitrisgalanisun-art
